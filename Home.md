@@ -5,8 +5,6 @@
 <br>
 <iframe src="https://datawrapper.dwcdn.net/fqlgU/1/" scrolling="no" frameborder="0" allowtransparency="true" width="600" height="402"></iframe>
 <br>
-<iframe id="datawrapper-chart-fqlgU" src="https://datawrapper.dwcdn.net/fqlgU/" scrolling="no" frameborder="0" allowtransparency="true" style="width: 0; min-width: 100% !important;" height="420"></iframe><script type="text/javascript">if("undefined"==typeof window.datawrapper)window.datawrapper={};window.datawrapper["fqlgU"]={},window.datawrapper["fqlgU"].embedDeltas={"100":721,"200":562,"300":484,"400":459,"500":445,"700":420,"800":420,"900":406,"1000":406},window.datawrapper["fqlgU"].iframe=document.getElementById("datawrapper-chart-fqlgU"),window.datawrapper["fqlgU"].iframe.style.height=window.datawrapper["fqlgU"].embedDeltas[Math.min(1e3,Math.max(100*Math.floor(window.datawrapper["fqlgU"].iframe.offsetWidth/100),100))]+"px",window.addEventListener("message",function(a){if("undefined"!=typeof a.data["datawrapper-height"])for(var b in a.data["datawrapper-height"])if("fqlgU"==b)window.datawrapper["fqlgU"].iframe.style.height=a.data["datawrapper-height"][b]+"px"});</script>
-<br>
 </body>
 <p>
 <br>
